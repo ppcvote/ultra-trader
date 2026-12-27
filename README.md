@@ -171,7 +171,7 @@ python scripts/start.py
 
 Built by [Ultra Lab](https://ultralab.tw) — a one-person AI product studio from Taiwan.
 
-[![Discord](https://img.shields.io/discord/1459618830773911633?color=5865F2&label=Discord&logo=discord&logoColor=white)](https://discord.gg/ewS4rWXvWk)
+[![Discord](https://img.shields.io/discord/1459618830773911633?color=5865F2&label=Discord&logo=discord&logoColor=white)](https://discord.gg/VRH8Jk7KzU)
 
 ## License
 
